@@ -1,2 +1,2 @@
 Add new rule to promotion condition
-![](https://photos.app.goo.gl/qwHSJoyxeW5Duvkm7)
+![](https://photos.google.com/share/AF1QipOetbz3sIxvHWKDeVUaXFi7oTmtapqY4zuL91jAkjELOUhMvEXCLgiFkyyVf0kF8A/photo/AF1QipNWxU2yNIULZtqfepoWEwg0GHeWKAcm08hpPc5a?key=cUtsSU5XeXM2RHFoQWhJaHpzRTEyUmtzQzVoSjZ3)
